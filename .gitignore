@@ -1,0 +1,11 @@
+.venv/
+.env
+data/raw/
+# keep the small aggregate files the dashboard needs; ignore the heavy raw/clean tables
+data/processed/retail_raw.parquet
+data/processed/sales_clean.parquet
+data/processed/_tmp.csv
+data/processed/train.parquet
+data/processed/test.parquet
+__pycache__/
+*.pyc
